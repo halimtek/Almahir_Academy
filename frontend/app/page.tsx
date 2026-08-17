@@ -1263,8 +1263,8 @@ export default function Home() {
                 <p className="mt-3 text-xs text-slate-400">
                   {teacher.languages}
                 </p>
-                
 
+{/* stn */}
                 <button className="mt-6 rounded-xl border border-slate-200 px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-emerald-200 hover:bg-emerald-50 hover:text-emerald-700">
                   View Profile
                 </button>
